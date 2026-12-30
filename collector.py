@@ -22,10 +22,10 @@ with serial.Serial(PORT, 9600, timeout=3) as arduino:
     with open(FILE, "a", newline="") as f:
         writer = csv.writer(f)
         if is_new:
-            writer.writerow(["r", "g", "b", "cor"])
+            writer.writerow(["r", "g", "b", "color"])
 
         while True:
-            color = input("\nColor name (empty to quit): ").strip().lower()
+            color = input("\nColor name - or empty to quit): ").strip().lower()
             if not color:
                 break
             input("Place the sample and press Enter...")
